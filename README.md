@@ -1,16 +1,19 @@
-## Hi there 👋
+# Good evening, I'm ClaudiaHarris1991 🧪
 
-<!--
-**ClaudiaHarris1991/ClaudiaHarris1991** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Network engineer · Hungarian native, Malay speaker
 
-Here are some ideas to get you started:
+> Hi. Build engineer, OCaml enjoyer. 🔥
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Big on jazz
+- Collecting hobbies faster than time
+- 📚 Learning Haskell and JavaScript
+- 🔨 Building a self-hosted dashboard
+- 🧪 Exploring developer tooling
+- Conversational Arabic
+- ⚡ I still keep a TODO.txt.
+- 🔭 Currently building a weekend experiment
+- 🌱 Learning Russian and Arabic
+- ⚡ Loves camping and thrifting
+- 🗣️ Learning Ukrainian
+
+_Thanks for reading — feel free to look around._
